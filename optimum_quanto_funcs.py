@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة optimum_quanto لـ APL.
 
-مكتبة optimum للغة APL.
+مكتبة optimum_quanto — مكتبة optimum للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية optimum، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -157,11 +157,6 @@ OPTIMUM_QUANTO_FUNCS = {
     "وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_كوانتيزيد_ترانسفورميرس_موديل_فوروارد": "optimum.quanto.models.transformers_models.QuantizedTransformersModel.forward",
     "وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_كوانتيزيد_ترانسفورميرس_موديل_كوانتيز": "optimum.quanto.models.transformers_models.QuantizedTransformersModel.quantize",
     "وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_كوانتيزيد_موديل_فور_كاوسال_LM": "optimum.quanto.models.transformers_models.QuantizedModelForCausalLM",
-    "وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_بيكس_ارت_ترانسفورمير_2_D_موديل": "optimum.quanto.models.diffusers_models.QuantizedPixArtTransformer2DModel",
-    "وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل": "optimum.quanto.models.diffusers_models.QuantizedDiffusersModel",
-    "وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل_فروم_بريترينيد": "optimum.quanto.models.diffusers_models.QuantizedDiffusersModel.from_pretrained",
-    "وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل_فوروارد": "optimum.quanto.models.diffusers_models.QuantizedDiffusersModel.forward",
-    "وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل_كوانتيز": "optimum.quanto.models.diffusers_models.QuantizedDiffusersModel.quantize",
     "وبتيموم_كوانتو_موديلس_شاريد_قاموس_شارديد_حالة_قاموس": "optimum.quanto.models.shared_dict.ShardedStateDict",
     "وبتيموم_كوانتو_موديلس_شاريد_قاموس_شارديد_حالة_قاموس_مفاتيح": "optimum.quanto.models.shared_dict.ShardedStateDict.keys",
     "وبتيموم_كوانتو_موديلس_هل_ترانسفورميرس_افيلابل": "optimum.quanto.models.is_transformers_available",
@@ -191,18 +186,14 @@ OPTIMUM_QUANTO_CONSTS = {
     "وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_SAFE_ويغتس_INDEX_NAME": "optimum.quanto.models.transformers_models.SAFE_WEIGHTS_INDEX_NAME",
     "وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_SAFE_ويغتس_NAME": "optimum.quanto.models.transformers_models.SAFE_WEIGHTS_NAME",
     "وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_كوانتيزيد_ترانسفورميرس_موديل_BASE_NAME": "optimum.quanto.models.transformers_models.QuantizedTransformersModel.BASE_NAME",
-    "وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_SAFE_ويغتس_INDEX_NAME": "optimum.quanto.models.diffusers_models.SAFE_WEIGHTS_INDEX_NAME",
-    "وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_إعداد_NAME": "optimum.quanto.models.diffusers_models.CONFIG_NAME",
-    "وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_سافيتينسورس_ويغتس_NAME": "optimum.quanto.models.diffusers_models.SAFETENSORS_WEIGHTS_NAME",
-    "وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل_BASE_NAME": "optimum.quanto.models.diffusers_models.QuantizedDiffusersModel.BASE_NAME",
 }
 
-IMPORT_MODULES = ['optimum', 'optimum.quanto.calibrate', 'optimum.quanto.library.extensions.cuda', 'optimum.quanto.library.extensions.extension', 'optimum.quanto.library.qbytes_mm', 'optimum.quanto.models', 'optimum.quanto.models.diffusers_models', 'optimum.quanto.models.shared_dict', 'optimum.quanto.models.transformers_models', 'optimum.quanto.nn.qconv2d', 'optimum.quanto.nn.qlayernorm', 'optimum.quanto.nn.qlinear', 'optimum.quanto.nn.qmodule', 'optimum.quanto.quantize', 'optimum.quanto.tensor.activations.qbytes', 'optimum.quanto.tensor.activations.qbytes_ops', 'optimum.quanto.tensor.activations.quantization', 'optimum.quanto.tensor.core', 'optimum.quanto.tensor.function', 'optimum.quanto.tensor.grouped', 'optimum.quanto.tensor.optimizers.absmax_optimizer', 'optimum.quanto.tensor.optimizers.affine_optimizer', 'optimum.quanto.tensor.optimizers.hqq_optimizer', 'optimum.quanto.tensor.optimizers.max_optimizer', 'optimum.quanto.tensor.optimizers.optimizer', 'optimum.quanto.tensor.optimizers.symmetric_optimizer', 'optimum.quanto.tensor.packed', 'optimum.quanto.tensor.qbits', 'optimum.quanto.tensor.qbytes', 'optimum.quanto.tensor.qtensor', 'optimum.quanto.tensor.qtype', 'optimum.quanto.tensor.weights.awq.packed', 'optimum.quanto.tensor.weights.awq.qbits', 'optimum.quanto.tensor.weights.marlin.fp8.packed', 'optimum.quanto.tensor.weights.marlin.fp8.qbits', 'optimum.quanto.tensor.weights.marlin.int4.packed', 'optimum.quanto.tensor.weights.marlin.int4.qbits', 'optimum.quanto.tensor.weights.marlin.permutations', 'optimum.quanto.tensor.weights.packing', 'optimum.quanto.tensor.weights.qbits', 'optimum.quanto.tensor.weights.qbytes', 'optimum.quanto.tensor.weights.quantization', 'optimum.quanto.tensor.weights.reordering', 'optimum.quanto.tensor.weights.tinygemm.packed', 'optimum.quanto.tensor.weights.tinygemm.qbits']
+IMPORT_MODULES = ['optimum', 'optimum.quanto.calibrate', 'optimum.quanto.library.extensions.cuda', 'optimum.quanto.library.extensions.extension', 'optimum.quanto.library.qbytes_mm', 'optimum.quanto.models', 'optimum.quanto.models.shared_dict', 'optimum.quanto.models.transformers_models', 'optimum.quanto.nn.qconv2d', 'optimum.quanto.nn.qlayernorm', 'optimum.quanto.nn.qlinear', 'optimum.quanto.nn.qmodule', 'optimum.quanto.quantize', 'optimum.quanto.tensor.activations.qbytes', 'optimum.quanto.tensor.activations.qbytes_ops', 'optimum.quanto.tensor.activations.quantization', 'optimum.quanto.tensor.core', 'optimum.quanto.tensor.function', 'optimum.quanto.tensor.grouped', 'optimum.quanto.tensor.optimizers.absmax_optimizer', 'optimum.quanto.tensor.optimizers.affine_optimizer', 'optimum.quanto.tensor.optimizers.hqq_optimizer', 'optimum.quanto.tensor.optimizers.max_optimizer', 'optimum.quanto.tensor.optimizers.optimizer', 'optimum.quanto.tensor.optimizers.symmetric_optimizer', 'optimum.quanto.tensor.packed', 'optimum.quanto.tensor.qbits', 'optimum.quanto.tensor.qbytes', 'optimum.quanto.tensor.qtensor', 'optimum.quanto.tensor.qtype', 'optimum.quanto.tensor.weights.awq.packed', 'optimum.quanto.tensor.weights.awq.qbits', 'optimum.quanto.tensor.weights.marlin.fp8.packed', 'optimum.quanto.tensor.weights.marlin.fp8.qbits', 'optimum.quanto.tensor.weights.marlin.int4.packed', 'optimum.quanto.tensor.weights.marlin.int4.qbits', 'optimum.quanto.tensor.weights.marlin.permutations', 'optimum.quanto.tensor.weights.packing', 'optimum.quanto.tensor.weights.qbits', 'optimum.quanto.tensor.weights.qbytes', 'optimum.quanto.tensor.weights.quantization', 'optimum.quanto.tensor.weights.reordering', 'optimum.quanto.tensor.weights.tinygemm.packed', 'optimum.quanto.tensor.weights.tinygemm.qbits']
 IMPORT_CHECK = r"(?<![\w.])(?:optimum)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 OPTIMUM_QUANTO_HELP = [
-    "# optimum_quanto - مكتبة optimum للغة APL",
+    "# optimum_quanto - مكتبة optimum_quanto — مكتبة optimum للغة APL للغة APL",
 ]
 
 _OPTIMUM_QUANTO_TOKEN = re.compile(
