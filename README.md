@@ -24,7 +24,7 @@ pip install optimum-quanto
 
 ## الكلمات اللي بتضيفها
 
-**183 عنصراً عربياً** (الدوال: 176، الثوابت: 7).
+**174 عنصراً عربياً** (الدوال: 171، الثوابت: 3).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -176,11 +176,6 @@ pip install optimum-quanto
 | `وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_كوانتيزيد_ترانسفورميرس_موديل_فوروارد` | `optimum.quanto.models.transformers_models.QuantizedTransformersModel.forward` | دالة |
 | `وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_كوانتيزيد_ترانسفورميرس_موديل_كوانتيز` | `optimum.quanto.models.transformers_models.QuantizedTransformersModel.quantize` | دالة |
 | `وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_كوانتيزيد_موديل_فور_كاوسال_LM` | `optimum.quanto.models.transformers_models.QuantizedModelForCausalLM` | دالة |
-| `وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_بيكس_ارت_ترانسفورمير_2_D_موديل` | `optimum.quanto.models.diffusers_models.QuantizedPixArtTransformer2DModel` | دالة |
-| `وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل` | `optimum.quanto.models.diffusers_models.QuantizedDiffusersModel` | دالة |
-| `وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل_فروم_بريترينيد` | `optimum.quanto.models.diffusers_models.QuantizedDiffusersModel.from_pretrained` | دالة |
-| `وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل_فوروارد` | `optimum.quanto.models.diffusers_models.QuantizedDiffusersModel.forward` | دالة |
-| `وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل_كوانتيز` | `optimum.quanto.models.diffusers_models.QuantizedDiffusersModel.quantize` | دالة |
 | `وبتيموم_كوانتو_موديلس_شاريد_قاموس_شارديد_حالة_قاموس` | `optimum.quanto.models.shared_dict.ShardedStateDict` | دالة |
 | `وبتيموم_كوانتو_موديلس_شاريد_قاموس_شارديد_حالة_قاموس_مفاتيح` | `optimum.quanto.models.shared_dict.ShardedStateDict.keys` | دالة |
 | `وبتيموم_كوانتو_موديلس_هل_ترانسفورميرس_افيلابل` | `optimum.quanto.models.is_transformers_available` | دالة |
@@ -207,7 +202,3 @@ pip install optimum-quanto
 | `وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_SAFE_ويغتس_INDEX_NAME` | `optimum.quanto.models.transformers_models.SAFE_WEIGHTS_INDEX_NAME` | ثابت |
 | `وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_SAFE_ويغتس_NAME` | `optimum.quanto.models.transformers_models.SAFE_WEIGHTS_NAME` | ثابت |
 | `وبتيموم_كوانتو_موديلس_ترانسفورميرس_موديلس_كوانتيزيد_ترانسفورميرس_موديل_BASE_NAME` | `optimum.quanto.models.transformers_models.QuantizedTransformersModel.BASE_NAME` | ثابت |
-| `وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_SAFE_ويغتس_INDEX_NAME` | `optimum.quanto.models.diffusers_models.SAFE_WEIGHTS_INDEX_NAME` | ثابت |
-| `وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_إعداد_NAME` | `optimum.quanto.models.diffusers_models.CONFIG_NAME` | ثابت |
-| `وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_سافيتينسورس_ويغتس_NAME` | `optimum.quanto.models.diffusers_models.SAFETENSORS_WEIGHTS_NAME` | ثابت |
-| `وبتيموم_كوانتو_موديلس_ديفوسيرس_موديلس_كوانتيزيد_ديفوسيرس_موديل_BASE_NAME` | `optimum.quanto.models.diffusers_models.QuantizedDiffusersModel.BASE_NAME` | ثابت |
