@@ -1,20 +1,20 @@
 {
-  "name": "optimum_quanto",
-  "package": "optimum-quanto",
-  "version": "1.0.0",
-  "title": "مكتبة optimum_quanto — مكتبة optimum للغة APL للغة APL",
-  "description": "مكتبة optimum للغة APL. كلمات عربية للغة APL تلف حزمة optimum.",
-  "entry": "optimum_quanto_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "optimum-quanto"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "optimum_quanto"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-optimum_quanto"
+ "name": "optimum_quanto",
+ "package": "optimum-quanto",
+ "version": "1.0.0",
+ "title": "مكتبة optimum_quanto للغة APL",
+ "description": "مكتبة optimum للغة APL. كلمات عربية للغة APL تلف حزمة optimum.",
+ "entry": "optimum_quanto_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "optimum-quanto"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "optimum_quanto"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-optimum_quanto"
 }
