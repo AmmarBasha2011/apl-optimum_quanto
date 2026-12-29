@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة optimum_quanto للغة APL
 
 مكتبة optimum للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `optimum`.
